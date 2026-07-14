@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kru — Legal</title>
+    <meta
+      name="description"
+      content="Privacy Policy and Terms of Use for the Kru Muay Thai training app."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          Kru
+        </a>
+        <h1>Legal</h1>
+        <p class="meta">
+          Policies for the Kru mobile app (guided Muay Thai training with an on-device coach voice).
+        </p>
+      </header>
+
+      <ul class="home-list">
+        <li>
+          <a href="./privacy.html">
+            <strong>Privacy Policy</strong>
+            <span>What data we collect, how we use it, and your choices.</span>
+          </a>
+        </li>
+        <li>
+          <a href="./terms.html">
+            <strong>Terms of Use</strong>
+            <span>Rules for using Kru, subscriptions, and disclaimers.</span>
+          </a>
+        </li>
+      </ul>
+
+      <footer>
+        <p>© <span id="year"></span> Kru. All rights reserved.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
